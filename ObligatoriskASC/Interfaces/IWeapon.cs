@@ -8,6 +8,6 @@ namespace ObligatoriskASC.Interfaces
 		string Name { get; set; }
 		int AttackValue { get; set; }
 		int Range { get; set; }
-		int Weight { get; set; }
+		int? Weight { get; set; }
 	}
 }

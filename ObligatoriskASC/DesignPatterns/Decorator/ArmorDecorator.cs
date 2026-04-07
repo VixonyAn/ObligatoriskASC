@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace ObligatoriskASC.DesignPatterns.Decorator
 {
-	public class ArmorDecorator
+	public class ArmorDecorator : IArmorDecorator
 	{ // Armor defense modifier
 		public IArmor _armor { get; set; }
 		public ArmorDecorator(IArmor armor)

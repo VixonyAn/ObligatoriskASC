@@ -12,7 +12,7 @@ namespace ObligatoriskASC.DesignPatterns.Composite
 	{
 		// Make the 'composite' list,add,remove
 		// List of armor in the inventory
-		private List<IArmor> armorList;
+		public List<IArmor> armorList;
 		// Max weight in armor that creatures can carry
 		public int WeightCapacity { get; set; }
 

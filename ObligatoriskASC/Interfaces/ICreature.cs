@@ -12,6 +12,6 @@ namespace ObligatoriskASC.Interfaces
 
 		int Attack();
 		void TakeDamage(int damage);
-		void Loot(WorldObject worldObject);
+		void Loot(IWorldObject worldObject);
 	}
 }

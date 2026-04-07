@@ -7,7 +7,7 @@ namespace ObligatoriskASC.Interfaces
 		string Name { get; set; }
 		int DefenseValue { get; set; }
 		int Durability { get; set; }
-		int Weight { get; set; }
+		int? Weight { get; set; }
 		public int TotalWeight(IArmorComposite comp);
 	}
 }

@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace ObligatoriskASC.DesignPatterns.Decorator
 {
-	public class WeaponDecorator
+	public class WeaponDecorator : IWeaponDecorator
 	{ // Weapon damage modifier
 		public IWeapon _weapon { get; set; }
 		public WeaponDecorator(IWeapon weapon)

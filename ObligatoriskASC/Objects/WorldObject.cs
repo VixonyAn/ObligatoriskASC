@@ -30,5 +30,8 @@ namespace ObligatoriskASC.Objects
 		/// Is this item removable, meaning it can be removed from the world when looted or interacted with.
 		/// </summary>
 		public bool Removable { get; set; }
+
+
+
 	}
 }
